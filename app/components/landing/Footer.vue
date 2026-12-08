@@ -14,7 +14,7 @@ import { contactEmail } from '~/data/landing'
         <NuxtLink to="/privacy">Политика конфиденциальности</NuxtLink>
         <a :href="`mailto:${contactEmail}`">{{ contactEmail }}</a>
       </nav>
-      <span class="copy">© 2026 Bangert Studio</span>
+      <span class="copy">© 2026 ПДД Тесты · <a href="https://bangertstudio.kz/" target="_blank" rel="noopener">Bangert Studio</a></span>
     </div>
   </footer>
 </template>
@@ -60,5 +60,11 @@ import { contactEmail } from '~/data/landing'
   margin-left: auto;
   color: var(--mut);
   font-size: 14px;
+}
+.copy a {
+  color: inherit;
+}
+.copy a:hover {
+  color: var(--ink);
 }
 </style>
