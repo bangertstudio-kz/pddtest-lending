@@ -14,6 +14,7 @@ export default defineNuxtConfig({
       meta: [
         { name: 'theme-color', content: '#0a0c11' },
         { name: 'yandex-verification', content: '0c862f7663b70e42' },
+        { name: 'msvalidate.01', content: '5379340A4808321C1C66A5A2CD070716' },
         { property: 'og:title', content: 'ПДД тесты - сдай теорию с первого раза' },
         {
           property: 'og:description',
