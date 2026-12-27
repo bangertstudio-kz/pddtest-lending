@@ -14,7 +14,7 @@ import { nav } from '~/data/landing'
         <a v-for="n in nav" :key="n.href" :href="n.href">{{ n.label }}</a>
       </nav>
       <!-- The web app: the same account as on the phone. -->
-      <a href="https://app.pddtest.bangertstudio.kz" class="signin">Войти</a>
+      <a href="https://app.testpdds.kz" class="signin">Войти</a>
       <a href="#download" class="btn small">Скачать</a>
     </div>
   </header>
