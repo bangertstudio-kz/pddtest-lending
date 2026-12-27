@@ -1,10 +1,14 @@
 // Landing copy. Facts - countries, rules, topics, questions, prices - are not
 // here: they come from the app's API (`useCatalog`).
 
-/** Store pages. Google Play's opens once the Android app is published. */
+/**
+ * Store pages. An empty one hides its button: Google Play's is
+ * https://play.google.com/store/apps/details?id=com.bangertstudio.pddtest once
+ * the Android app is published.
+ */
 export const storeLinks = {
   appStore: 'https://apps.apple.com/app/id6817777413',
-  googlePlay: 'https://play.google.com/store/apps/details?id=com.bangertstudio.pddtest',
+  googlePlay: '',
 }
 
 /** The one address the site gives: support, the offer, personal data. */

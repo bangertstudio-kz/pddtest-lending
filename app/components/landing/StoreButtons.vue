@@ -12,7 +12,7 @@ import { storeLinks } from '~/data/landing'
       </svg>
       <span><small>Загрузите в</small>App Store</span>
     </a>
-    <a :href="storeLinks.googlePlay" target="_blank" rel="noopener" class="store">
+    <a v-if="storeLinks.googlePlay" :href="storeLinks.googlePlay" target="_blank" rel="noopener" class="store">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.7 2.6-11.6 6.6 8.9-9.2zm0-2.4L6.4 1.6 18 8.2l-2.7 2.6zm3.9 3.8 2.6-1.5c.8-.5.8-1.6 0-2.1l-2.6-1.5-2.9 2.6 2.9 2.5z"
