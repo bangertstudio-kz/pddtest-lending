@@ -7,6 +7,13 @@ export default defineNuxtConfig({
   // NUXT_PUBLIC_API_BASE overrides it, e.g. a local `make up` at
   // http://127.0.0.1:8100.
   runtimeConfig: { public: { apiBase: 'https://api.pddtest.bangertstudio.kz' } },
+  // Vercel keeps a page ten minutes, then asks the API again: that is how long
+  // a new piece of news takes to show, with no rebuild.
+  routeRules: {
+    '/news': { redirect: { to: '/news/kz', statusCode: 302 } },
+    '/news/**': { isr: 600 },
+    '/sitemap.xml': { isr: 600 },
+  },
   app: {
     head: {
       htmlAttrs: { lang: 'ru' },

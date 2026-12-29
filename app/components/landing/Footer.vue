@@ -9,7 +9,9 @@ import { contactEmail } from '~/data/landing'
         <img src="/icon.png" alt="" width="28" height="28" />
         <span>ПДД Тесты</span>
       </NuxtLink>
-      <nav class="links" aria-label="Документы">
+      <nav class="links" aria-label="Ещё">
+        <NuxtLink to="/news/kz">Новости Казахстана</NuxtLink>
+        <NuxtLink to="/news/ru">Новости России</NuxtLink>
         <NuxtLink to="/offer">Договор оферты</NuxtLink>
         <NuxtLink to="/privacy">Политика конфиденциальности</NuxtLink>
         <a :href="`mailto:${contactEmail}`">{{ contactEmail }}</a>

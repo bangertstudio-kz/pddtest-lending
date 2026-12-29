@@ -15,9 +15,9 @@ export const storeLinks = {
 export const contactEmail = 'alexganbert@gmail.com'
 
 export const nav = [
-  { href: '#countries', label: 'Страны' },
-  { href: '#pricing', label: 'Цены' },
-  { href: '#faq', label: 'Вопросы' },
+  { href: '/#countries', label: 'Страны' },
+  { href: '/#pricing', label: 'Цены' },
+  { href: '/#faq', label: 'Вопросы' },
 ]
 
 /** The app's screens the phones show: the store screenshots' raw frames. */

@@ -1,6 +1,11 @@
 <script setup lang="ts">
-import { nav } from '~/data/landing'
+import { nav, visitorCountry } from '~/data/landing'
 
+// A reader in Russia starts with Russia's news; everyone else with Kazakhstan's.
+const news = ref('/news/kz')
+onMounted(() => {
+  if (visitorCountry() === 'RU') news.value = '/news/ru'
+})
 </script>
 
 <template>
@@ -11,11 +16,12 @@ import { nav } from '~/data/landing'
         <span>ПДД Тесты</span>
       </NuxtLink>
       <nav class="nav" aria-label="Разделы">
-        <a v-for="n in nav" :key="n.href" :href="n.href">{{ n.label }}</a>
+        <NuxtLink v-for="n in nav" :key="n.href" :to="n.href">{{ n.label }}</NuxtLink>
+        <NuxtLink :to="news" :class="{ on: $route.path.startsWith('/news') }">Новости</NuxtLink>
       </nav>
       <!-- The web app: the same account as on the phone. -->
       <a href="https://app.testpdds.kz" class="signin">Войти</a>
-      <a href="#download" class="btn small">Скачать</a>
+      <NuxtLink to="/#download" class="btn small">Скачать</NuxtLink>
     </div>
   </header>
 </template>
@@ -59,7 +65,8 @@ import { nav } from '~/data/landing'
   text-decoration: none;
   transition: color 0.2s;
 }
-.nav a:hover {
+.nav a:hover,
+.nav a.on {
   color: var(--ink);
 }
 .signin {
